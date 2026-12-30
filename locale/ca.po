@@ -61,3 +61,15 @@ msgstr "Base (Moneda de la empresa)"
 msgctxt "field:account.invoice.tax,company_currency:"
 msgid "Company Currency"
 msgstr "Moneda empressa"
+
+msgctxt "field:account.invoice.line,company_amount_cache:"
+msgid "Amount (Company Currency)"
+msgstr "Import (moneda de l’empresa)"
+
+msgctxt "field:account.invoice.tax,company_amount_cache:"
+msgid "Amount (Company Currency)"
+msgstr "Import (moneda de l’empresa)"
+
+msgctxt "field:account.invoice.tax,company_base_cache:"
+msgid "Base (Company Currency)"
+msgstr "Base (moneda de l’empresa)"
